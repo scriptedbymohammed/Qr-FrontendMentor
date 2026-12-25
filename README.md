@@ -8,8 +8,8 @@ This is my solution to the [QR code component challenge on Frontend Mentor](http
 
 ## Links
 
-- Solution URL: [GitHub repository](ADD_REPO_LINK)
-- Live Site URL: [Live demo](ADD_LIVE_LINK)
+- Solution URL: [GitHub repository](https://github.com/scriptedbymohammed/Qr-FrontendMentor)
+- Live Site URL: [Live demo](https://scriptedbymohammed.github.io/Qr-FrontendMentor/)
 
 ## Built with
 
