@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --bg-color: hsl(212, 45%, 89%);
+    --white: hsl(0, 0%, 100%);
+    --heading-color:hsl(218, 44%, 22%);
+    --p-color: hsl(216, 15%, 48%);
+}
+
+a,span{
+    display: inline-block;
+}
+
+
+a{
+    text-decoration: none;
+}
+
+body{
+    font-family: "Outfit", sans-serif;
+}
+
+
+#home{
+    min-height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--bg-color);
+}
+
+.card{
+    background-color: var(--white);
+    max-width: 350px;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+}   
+
+.card img{
+    max-width: 100%;
+    border-radius: 12px;
+}
+
+
+.card h1{
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--heading-color);
+    margin: 15px 0;
+}
+
+
+.card p{
+    font-size: 15px;
+    font-weight: 400;
+    color: var(--p-color);
+}
