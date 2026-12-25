@@ -33,6 +33,11 @@ I practiced using CSS variables for colors and centering a component with Flexbo
 
 I also learned how to import only the font weights I need from Google Fonts.
 
+## Challenges and next steps
+
+Matching the typography was a challenge until I checked the style guide. Next time, I will read it before writing CSS and test on 320px screens early.
+
+
 ## AI Collaboration
 
 I used Claude to ask about CSS variables and font weights, and to review my code. I applied the changes and tested the result myself.
